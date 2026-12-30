@@ -28,13 +28,14 @@ window.DATA = {
         { game: "gi", character: "Raiden Shogun", note: "Burst National", image: "images/suman-raiden.png", link: "" },
         { game: "gi", character: "Nefer", note: "Hypercarry", image: "images/suman-nefer.png", link: "" }
       ] },
-    { name: "Friend 2", uid: { gi: "", hsr: "", zzz: "" }, builds: [] }
+    { name: "ShadowIvy", uid: { gi: "", hsr: "", zzz: "" }, builds: [
+        { game: "gi", character: "Ineffa", note: "Lunar Off-Field", image: "images/sid-ineffa.png", link: "" },
+        { game: "gi", character: "Columbina", note: "Lunar Off-Field", image: "images/sid-columbina.png", link: "" },
+    ] }
   ],
   links: [
     { title: "Akasha", url: "https://akasha.cv/", note: "Genshin build rankings" },
-    { title: "Enka.Network", url: "https://enka.network/", note: "Showcase cards for Genshin, HSR and ZZZ" },
-    { title: "Game8 Genshin", url: "https://game8.co/games/Genshin-Impact", note: "Guides and banner dates" },
-    { title: "Game8 Wuthering Waves", url: "https://game8.co/games/Wuthering-Waves", note: "Guides and banner dates" }
+    { title: "Enka.Network", url: "https://enka.network/", note: "Showcase cards for Genshin, HSR and ZZZ" }
     // Add videos like: ,{ title: "...", url: "https://youtu.be/...", note: "..." }
   ]
 };
