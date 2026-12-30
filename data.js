@@ -22,10 +22,11 @@ window.DATA = {
   // uid: in-game UIDs (leave "" if they don't play).
   // builds: image = screenshot in the images folder; link = optional build page.
   members: [
-    { name: "Friend 1",
+    { name: "MiawMiawIGuess",
       uid: { gi: "", hsr: "", zzz: "" },
       builds: [
-        { game: "gi", character: "Hu Tao", note: "Sample: replace me", image: "", link: "" }
+        { game: "gi", character: "Raiden Shogun", note: "Burst National", image: "images/suman-raiden.png", link: "" },
+        { game: "gi", character: "Nefer", note: "Hypercarry", image: "images/suman-nefer.png", link: "" }
       ] },
     { name: "Friend 2", uid: { gi: "", hsr: "", zzz: "" }, builds: [] }
   ],
