@@ -28,9 +28,11 @@ window.DATA = {
         { game: "gi", character: "Raiden Shogun", note: "Burst National", image: "images/suman-raiden.png", link: "" },
         { game: "gi", character: "Nefer", note: "Hypercarry", image: "images/suman-nefer.png", link: "" }
       ] },
-    { name: "ShadowIvy", uid: { gi: "", hsr: "", zzz: "" }, builds: [
+    { name: "ShadowIvy", 
+      uid: { gi: "", hsr: "", zzz: "" }, 
+      builds: [
         { game: "gi", character: "Ineffa", note: "Lunar Off-Field", image: "images/sid-ineffa.png", link: "" },
-        { game: "gi", character: "Columbina", note: "Lunar Off-Field", image: "images/sid-columbina.png", link: "" },
+        { game: "gi", character: "Columbina", note: "Lunar Off-Field", image: "images/sid-columbina.png", link: "" }
     ] }
   ],
   links: [
