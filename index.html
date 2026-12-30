@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6 Paimons Genshin</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito+Sans:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="stars" aria-hidden="true"><i>✦</i><i>✦</i><i>✦</i><i>✦</i><i>✦</i><i>✦</i></div>
+  <h1>6 Paimons Genshin</h1>
+  <p>Banners, builds and bookmarks for our gacha crew.</p>
+  <nav><a href="#calendar">Calendar</a><a href="#builds">Builds</a><a href="#links">Links</a></nav>
+</header>
+<main>
+  <section id="calendar">
+    <h2>Event calendar</h2>
+    <div id="filters" class="chips"></div>
+    <div class="month-bar"><button id="prev" aria-label="Previous month">‹</button><h3 id="month"></h3><button id="next" aria-label="Next month">›</button></div>
+    <div id="grid" class="grid"></div>
+    <h3>Coming up</h3>
+    <ul id="upcoming" class="upcoming"></ul>
+  </section>
+  <section id="builds">
+    <h2>Our builds</h2>
+    <input id="search" type="search" placeholder="Search by friend or character" aria-label="Search builds">
+    <div id="members"></div>
+  </section>
+  <section id="links">
+    <h2>Useful links and videos</h2>
+    <div id="refs" class="cards"></div>
+  </section>
+</main>
+<footer>Fan site, not affiliated with HoYoverse or Kuro Games. Dates marked “expected” can change.</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
