@@ -37,7 +37,10 @@ window.DATA = {
   ],
   links: [
     { title: "Akasha", url: "https://akasha.cv/", note: "Genshin build rankings" },
-    { title: "Enka.Network", url: "https://enka.network/", note: "Showcase cards for Genshin, HSR and ZZZ" }
+    { title: "Enka.Network", url: "https://enka.network/", note: "Showcase cards for Genshin, HSR and ZZZ" },
+    { title: "Lunaris", url: "https://lunaris.moe/", note: "Genshin leaks" },
+    { title: "Stygian.moe", url: "https://www.stygian.moe/", note: "Stygian clears" },
+    { title: "Teyvatica", url: "https://teyvatica.com/", note: "Genshin lore wiki" }
     // Add videos like: ,{ title: "...", url: "https://youtu.be/...", note: "..." }
   ]
 };
