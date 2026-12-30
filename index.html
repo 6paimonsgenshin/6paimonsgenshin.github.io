@@ -5,36 +5,49 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>6 Paimons Genshin</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito+Sans:wght@400;700&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
-<header>
-  <div class="stars" aria-hidden="true"><i>✦</i><i>✦</i><i>✦</i><i>✦</i><i>✦</i><i>✦</i></div>
-  <h1>6 Paimons Genshin</h1>
-  <p>Banners, builds and bookmarks for our gacha crew.</p>
-  <nav><a href="#calendar">Calendar</a><a href="#builds">Builds</a><a href="#links">Links</a></nav>
-</header>
+<canvas id="sky" aria-hidden="true"></canvas>
+<nav class="side" aria-label="Main">
+  <strong>✦ 6 Paimons</strong>
+  <a href="#home">🏠 <span>Home</span></a>
+  <a href="#calendar">📅 <span>Calendar</span></a>
+  <a href="#builds">⚔️ <span>Builds</span></a>
+  <a href="#links">🔗 <span>Links</span></a>
+</nav>
 <main>
+  <section id="home">
+    <h1>6 Paimons Genshin</h1>
+    <div id="hero" class="hero"></div>
+    <div id="tiles" class="cards"></div>
+  </section>
   <section id="calendar">
     <h2>Event calendar</h2>
     <div id="filters" class="chips"></div>
-    <div class="month-bar"><button id="prev" aria-label="Previous month">‹</button><h3 id="month"></h3><button id="next" aria-label="Next month">›</button></div>
+    <div class="bar"><button id="prev" aria-label="Previous month">‹</button><h3 id="month"></h3><button id="next" aria-label="Next month">›</button></div>
     <div id="grid" class="grid"></div>
-    <h3>Coming up</h3>
-    <ul id="upcoming" class="upcoming"></ul>
+    <div id="detail" class="list" aria-live="polite"></div>
   </section>
   <section id="builds">
-    <h2>Our builds</h2>
-    <input id="search" type="search" placeholder="Search by friend or character" aria-label="Search builds">
-    <div id="members"></div>
+    <h2>Friend builds</h2>
+    <input id="search" type="search" placeholder="Search a character" aria-label="Search characters">
+    <div id="friends" class="chips"></div>
+    <div id="bgames" class="chips"></div>
+    <div id="profiles" class="chips"></div>
+    <div id="gallery" class="gallery"></div>
   </section>
   <section id="links">
-    <h2>Useful links and videos</h2>
+    <h2>Links and videos</h2>
     <div id="refs" class="cards"></div>
   </section>
 </main>
-<footer>Fan site, not affiliated with HoYoverse or Kuro Games. Dates marked “expected” can change.</footer>
+<dialog id="viewer" aria-label="Build viewer">
+  <div class="bar"><h3 id="vtitle"></h3><button id="close">Close</button></div>
+  <div class="stage"><img id="vimg" alt=""></div>
+  <div class="bar"><button id="vprev">‹ Previous</button><a id="vlink" target="_blank" rel="noopener">Open full build</a><button id="vnext">Next ›</button></div>
+</dialog>
 <script src="data.js"></script>
-<script src="app.js"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>
